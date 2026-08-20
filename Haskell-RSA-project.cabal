@@ -1,0 +1,11 @@
+cabal-version:      2.4
+name:               Haskell-RSA-project
+version:            0.1.0.0
+build-type:         Simple
+
+executable Haskell-RSA-project
+  hs-source-dirs:      .
+  main-is:             main.hs
+  default-language:    Haskell2010
+  ghc-options:         -Wall
+  build-depends:       base >=4.7 && <5
